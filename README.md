@@ -67,6 +67,25 @@ Seven roles, each with its own tailored home:
 | --- | --- | --- |
 | ![Dashboard](docs/03-dashboard.png) | ![Booking](docs/10-booking.png) | ![Fees](docs/12-fees.png) |
 
+<details>
+<summary><b>More screens</b> (sign-in, timetable, homework, attendance, facilities, tickets, library, events)</summary>
+
+<br>
+
+| Code sign-in | Timetable | Homework |
+| --- | --- | --- |
+| ![Sign in](docs/01-login.png) | ![Timetable](docs/04-timetable.png) | ![Homework](docs/05-homework.png) |
+
+| Attendance | Facilities | Session ticket |
+| --- | --- | --- |
+| ![Attendance](docs/07-attendance.png) | ![Facilities](docs/09-facilities.png) | ![Ticket](docs/11-ticket.png) |
+
+| Library | Events |
+| --- | --- |
+| ![Library](docs/13-library.png) | ![Events](docs/14-events.png) |
+
+</details>
+
 ## Stack
 
 - **Frontend:** Vite, React 18, TypeScript. No UI libraries: the design system is
