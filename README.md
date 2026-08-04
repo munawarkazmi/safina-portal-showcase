@@ -100,6 +100,15 @@ Seven roles, each with its own tailored home:
 
 Everything runs on free tiers.
 
+## Plain-language guide
+
+For a non-specialist reader there is a four-page guide,
+[docs/explainer/explainer.pdf](docs/explainer/explainer.pdf), which explains
+why money is corrected by reversal rather than edited, how the billing rules
+match a real institute, and why this is the one project here whose claims a
+reader cannot re-derive. Its source is committed alongside it and builds with
+`latexmk -pdf explainer.tex`.
+
 ## Where to look
 
 The interesting engineering lives in `supabase/`: fifteen ordered SQL files that
