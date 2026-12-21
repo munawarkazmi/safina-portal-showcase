@@ -4,6 +4,8 @@
 
 # Safina Portal
 
+<a href="https://munawarkazmi.com/projects/safina-portal-guide.html"><img src="https://raw.githubusercontent.com/munawarkazmi/munawarkazmi/main/assets/link-guide.svg" height="42" alt="Read the plain-language guide"></a>
+
 **The complete school management system of Safina International, Multan**
 
 Admissions, classes, homework, attendance, billing, payroll, library, facilities,
